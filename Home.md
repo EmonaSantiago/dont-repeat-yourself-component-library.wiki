@@ -6,6 +6,7 @@ Welcome to the dont-repeat-yourself-component-library wiki!
 * 👀 [Analyse](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/%F0%9F%91%80-Analyse)
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
+* 📜 [Bronnen]()
 
 ## Navigeer door deze Repository heen.
 * 💻 [Code](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library)

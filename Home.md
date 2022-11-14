@@ -1,6 +1,7 @@
 Welcome to the dont-repeat-yourself-component-library wiki!
 
 ## Navigeer door deze wiki heen. 
+* 👩🏻‍💻 [Work in progress]
 * 📝 [Debriefing]()
 * 📐 [Ontwerp]()
 * 👀 [Analyse]()

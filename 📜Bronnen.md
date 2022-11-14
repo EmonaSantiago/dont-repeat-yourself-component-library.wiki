@@ -1,1 +1,2 @@
+- [Library repo](https://github.com/DaanKorver/cmd-midterm-components)
 - [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/)

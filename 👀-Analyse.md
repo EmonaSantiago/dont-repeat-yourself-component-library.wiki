@@ -4,6 +4,9 @@
 
 
 ### Library Team (Deeltaak)
+[Repo Library](https://github.com/DaanKorver/cmd-midterm-components)
+
 Working on the library components:
 - Emona, Nandita, Daan, Boudewijn, Shauri, Matthijs.
+
 

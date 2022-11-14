@@ -9,6 +9,6 @@ Welcome to the dont-repeat-yourself-component-library wiki!
 * 🎁 [Presentatie]()
 
 ## Navigeer door deze Repository heen.
-* 💻 [Code]()
+* 💻 [Code](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library)
 * ❌ [Issues]()
-* 🧾 [Github Projects]()
+* 🧾 [Github Projects](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/projects?query=is%3Aopen)

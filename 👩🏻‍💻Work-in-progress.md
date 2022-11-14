@@ -1,4 +1,6 @@
 # Emona's work in progress
+### Updates
+Check: [Project board](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/projects?query=is%3Aopen)
 
 ### Components tasks
 (ma 16-11-22)

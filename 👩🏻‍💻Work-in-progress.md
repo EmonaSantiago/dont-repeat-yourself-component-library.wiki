@@ -3,7 +3,7 @@
 Check: [Project board](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/projects?query=is%3Aopen)
 
 ### Components tasks
-(ma 16-11-22)
+# (ma 16-11-22)
 
 <img width="377" alt="Schermafbeelding 2022-11-14 om 16 55 42" src="https://user-images.githubusercontent.com/90447045/201705725-acf446e0-e5c3-4e3b-af7b-1c1e4f7a9281.png">
 
@@ -14,6 +14,7 @@ De start taken:
 
 - Styling buttons
 
+# (DI 15-11-22)
 
 ## Tasks
 Keep the projectboard up to date. De Floating-Navigation staat klaar om een check-up review.

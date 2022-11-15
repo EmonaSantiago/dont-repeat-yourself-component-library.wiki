@@ -14,6 +14,9 @@ De start taken:
 
 - Styling buttons
 
+
+## Tasks
+Keep the projectboard up to date.
 <img width="1440" alt="Schermafbeelding 2022-11-15 om 13 58 09" src="https://user-images.githubusercontent.com/90447045/201925597-5924b990-f474-451a-86cb-3cd45d161564.png">
 
 

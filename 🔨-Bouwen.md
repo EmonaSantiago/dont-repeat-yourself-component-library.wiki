@@ -8,3 +8,9 @@ De component library: een serie herbruikbare bouwblokken voor een opdrachtgever 
 - Herhaling niet meer hoeft (DRY!)
 - Bugs oplossen eenvoudiger wordt
 - Samenwerken makkelijker wordt
+
+## Linken met de gemaakte Component Library
+### De component library link
+https://www.npmjs.com/package/cmd-midterm-components
+
+Om de package te kunnen gebruiken heb ik de npm moeten installeren in de terminal. Dit gaat erg eenvoudig. 

@@ -5,7 +5,7 @@ Welcome to the dont-repeat-yourself-component-library wiki!
 * 📐 [Ontwerp](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/Ontwerp)
 * 👀 [Analyse](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/%F0%9F%91%80-Analyse)
 * 🔨 [Bouwen](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/%F0%9F%94%A8-Bouwen)
-* 🔌 [Testen]()
+* 🔌 [Testen](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/Testen)
 * 📜 [Bronnen](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/%F0%9F%93%9CBronnen)
 
 ## Navigeer door deze Repository heen.

@@ -2,7 +2,7 @@ Welcome to the dont-repeat-yourself-component-library wiki!
 
 ## Navigeer door deze wiki heen. 
 * 👩🏻‍💻 [Work in progress](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BBWork-in-progress)
-* 📐 [Ontwerp]()
+* 📐 [Ontwerp](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/Ontwerp)
 * 👀 [Analyse](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/%F0%9F%91%80-Analyse)
 * 🔨 [Bouwen](https://github.com/EmonaSantiago/dont-repeat-yourself-component-library/wiki/%F0%9F%94%A8-Bouwen)
 * 🔌 [Testen]()
